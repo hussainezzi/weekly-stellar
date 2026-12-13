@@ -2,8 +2,9 @@
 
 Single-file, self-contained newsletter pages (images embedded as base64).
 
-- Latest — Issue 8: `index.html` (https://hussainezzi.github.io/weekly-stellar/)
-- Issue 8 direct: `issue-8.html`
+- Latest — Issue 9: `index.html` (https://hussainezzi.github.io/weekly-stellar/)
+- Issue 9 direct: `issue-9.html`
+- Issue 8 archive: `issue-8.html`
 - Issue 7 archive: `issue-7.html`
 - Issue 6 archive: `issue-6.html`
 - Issue 4 archive: `issue-4.html`
